@@ -20,7 +20,7 @@ An omnichannel retailer (website, mobile app, marketplace) sells six product cat
 
 Data dictionary: [clean_orders.csv](clean_orders.csv)
 
-## Source fields [clean_orders.csv]
+## Source fields [clean_orders.csv](clean_orders.csv)
 | Field | Description |
 |---|---|
 | Order ID | Unique order reference |
@@ -70,7 +70,7 @@ All assumptions are editable (blue cells on the `Scenarios` sheet) and the resul
 
 These are modelled estimates, not realised results. The `Scenarios` sheet also has a sensitivity grid (discount cap vs share of orders lost).
 
-## Workbook guide (Retail_Sales_Profitability_Analysis.xlsx)
+## Workbook guide [Retail_Sales_Profitability_Analysis.xlsx](Retail_Sales_Profitability_Analysis.xlsx)
 | Sheet | Contents |
 |---|---|
 | Summary | Problem, method, findings, recommendations, resume bullets |
