@@ -18,7 +18,7 @@ An omnichannel retailer (website, mobile app, marketplace) sells six product cat
 | Dimensions | 5 regions, 6 categories, 3 channels, 3 customer segments |
 | Net revenue / profit | ₹1.63 Cr / ₹19.2 lakh (11.8% margin) |
 
-Data dictionary: [clean_orders.csv](raw_orders.csv)
+Data dictionary: [clean_orders.csv][raw_orders.csv]
 
 ## Source fields (clean_orders.csv)
 | Field | Description |
