@@ -4,7 +4,7 @@ An end-to-end Excel analytics project: data cleaning, formula-driven analysis, a
 
 > **Data note:** the dataset is **simulated** to mimic real retail behaviour: festive-season peaks, category margins, discount and return patterns. The workbook works unchanged with a real order extract that has the same columns.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Business problem
 An omnichannel retailer (website, mobile app, marketplace) sells six product categories across five regions. Revenue spikes every festive season, but management suspects heavy discounting and product returns are eroding profit. **Goal: find where profit leaks and estimate what fixing it is worth.**
