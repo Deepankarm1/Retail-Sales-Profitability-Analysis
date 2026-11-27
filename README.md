@@ -18,7 +18,35 @@ An omnichannel retailer (website, mobile app, marketplace) sells six product cat
 | Dimensions | 5 regions, 6 categories, 3 channels, 3 customer segments |
 | Net revenue / profit | ₹1.63 Cr / ₹19.2 lakh (11.8% margin) |
 
-Data dictionary: [docs/data_dictionary.md](docs/data_dictionary.md)
+Data dictionary: [clean_orders.csv](raw_orders.csv)
+
+## Source fields (clean_orders.csv)
+| Field | Description |
+|---|---|
+| Order ID | Unique order reference |
+| Order Date | Order date (2025) |
+| Customer ID | Unique customer reference |
+| Customer Segment | Consumer, Small Business or Corporate |
+| Region | North, South, East, West or Central |
+| Category | Electronics, Home & Kitchen, Fashion, Beauty, Sports, Grocery |
+| Channel | Website, Mobile App or Marketplace |
+| Quantity | Units ordered |
+| Unit Price / Unit Cost | Per-unit selling price and cost (₹) |
+| Discount % | Discount given on list price |
+| Returned? | Yes if the order was returned |
+| Delivery Days | Days from order to delivery |
+
+raw_orders.csv has the same fields before cleaning (duplicates, blank regions, inconsistent region text).
+
+## Calculated fields (in the workbook)
+| Field | Formula |
+|---|---|
+| Gross Sales | Quantity × Unit Price × (1 − Discount) |
+| Net Revenue | Gross Sales, or 0 if the order was returned |
+| Profit | Gross Sales − Quantity × Unit Cost; returned orders lose 8% of Gross Sales (return handling, editable) |
+| Discount Band / Delivery Band | Grouping fields for the analysis tables |
+| Loss-Making Order | 1 when Profit is negative |
+
 
 ## Key findings
 | # | Finding |
@@ -42,7 +70,7 @@ All assumptions are editable (blue cells on the `Scenarios` sheet) and the resul
 
 These are modelled estimates, not realised results. The `Scenarios` sheet also has a sensitivity grid (discount cap vs share of orders lost).
 
-## Workbook guide (`Retail_Sales_Profitability_Analysis.xlsx`)
+## Workbook guide (Retail_Sales_Profitability_Analysis.xlsx)
 | Sheet | Contents |
 |---|---|
 | Summary | Problem, method, findings, recommendations, resume bullets |
